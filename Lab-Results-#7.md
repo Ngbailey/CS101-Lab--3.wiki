@@ -1,4 +1,4 @@
-**code:  **
+**code:**
 https://github.com/Ngbailey/CS101-Lab--3/blob/main/Lab%207/lab%207%20project.py
 
 **Results:**
